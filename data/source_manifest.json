@@ -7,7 +7,11 @@
     "sha256": "d25e1d4680b2b91bcf5fd0a6b690f26c3bdfd52eb4e434e69018cb7bd60f6782",
     "bytes": 3240604,
     "recorded_at": "2026-11-10T03:32:56.295684+00:00",
-    "role": "development and holdout"
+    "role": "development and holdout",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "license_metadata_url": "https://api.kaggle.com/v1/datasets/view/ahsan81/hotel-reservations-classification-dataset",
+    "attribution": "Ahsan Raza (Kaggle publisher), Hotel Reservations Dataset"
   },
   {
     "dataset": "B",
@@ -17,6 +21,11 @@
     "sha256": "7c2ae42a7353905ea136e5c2287f17c92c5435826598bfbb8491c6f0c7b1fc06",
     "bytes": 16855599,
     "recorded_at": "2026-11-10T03:32:56.302212+00:00",
-    "role": "external evaluation only"
+    "role": "external evaluation only",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "license_metadata_url": "https://api.kaggle.com/v1/datasets/view/jessemostipak/hotel-booking-demand",
+    "attribution": "Nuno Antonio, Ana de Almeida and Luis Nunes (original datasets); Jesse Mostipak (combined Kaggle edition)",
+    "original_publication": "https://doi.org/10.1016/j.dib.2018.11.126"
   }
 ]
