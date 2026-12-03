@@ -2,7 +2,7 @@
 
 **Course:** CISC7204 Data Science and Data Visualization (2026/27, Semester 1)
 **Team:** Class D - Team 04
-**Members:** ZHOU ZIROU (mc64893), GUO YUANQI (mc64906), LIU HAIXIANG (mc64929), CHAN KA WAI (mc64933), LUO JUNPENG (mc65102), WANG XIAOYANG (mc65211)
+**Members:** ZHOU ZIROU, GUO YUANQI, LIU HAIXIANG, CHAN KA WAI, LUO JUNPENG, WANG XIAOYANG
 **Project:** Hotel booking cancellation prediction under a frozen evaluation protocol
 **Frozen run:** `outputs/20261110T034047Z_full_seed42`
 
@@ -17,7 +17,7 @@
 | Visuals | `figures/` (six figures, also embedded in the notebook and in the run directory) |
 | GitHub URL of the public repository | section 3 below |
 
-Everything unpacks into this single `hotel_cancellation/` folder.
+The course submission ZIP unpacks into a single `hotel_cancellation/` folder.
 
 ## 2. Reading order
 
@@ -25,13 +25,13 @@ Everything unpacks into this single `hotel_cancellation/` folder.
 2. `outputs/01_source_calculations.xlsx` - all A records with the six derived fields as Excel formulas (columns T:Z).
 3. `outputs/latest_run.txt` - points to the active run directory, which holds the result summary, the evaluation workbook, predictions and evidence.
 4. `protocol.md` - evaluation rules frozen before the hold-out was read; `protocol_reference.md` - the earlier feasibility plan.
-5. `references/` - read-only copies of the team proposal, work plan, and the pre-rerun presentation deck and script. The deck and script are kept for provenance only: their numbers predate this rerun and are superseded by `results_summary.md`.
+5. [Course reference provenance](references/original_inputs_manifest.json) records the project proposal, work plan, and pre-rerun presentation. The proposal documents the study design, the work plan records team organization, and the earlier presentation and script document claims that predate the frozen run. See `results_summary.md` for the current results.
 
 ## 3. Public repository
 
 Project repository (public): **https://github.com/liuhaixiang-um/cisc7204-Class_D-Team_04**
 
-The repository mirrors this archive: README, data manifest, notebooks, source code, requirements and result tables.
+This public edition contains the data, executed notebook, source code, requirements and result tables for the frozen run. The team proposal, work plan and pre-rerun deck are available in the course submission. The provenance manifest records their original hashes.
 
 ## 4. Data
 
@@ -41,6 +41,13 @@ The repository mirrors this archive: README, data manifest, notebooks, source co
 | B (`data/raw/B.csv`) | 119,390 x 32 | Kaggle, `jessemostipak/hotel-booking-demand` | External transfer test only |
 
 Both files are shipped in full. `data/source_manifest.json` records the source page, download URL, byte size and SHA-256 for each file, and `verify_provenance.py` re-checks those hashes offline. A is modelled on 22 features: 16 raw fields plus 6 fields derived in the workbook (the identifier, the raw day-of-month and the target are not features). B is modelled on a 9-feature subset that exists in both datasets with comparable meaning. The target is cancellation (1 = canceled). Dataset A contains 37 impossible dates (2018-02-29), 78 zero-night stays and 545 zero-price bookings; all are retained in the main analysis and used to define the sensitivity runs.
+
+### Data licensing and attribution
+
+- **Dataset A.** Ahsan Raza, [Hotel Reservations Dataset](https://www.kaggle.com/datasets/ahsan81/hotel-reservations-classification-dataset), as published on Kaggle under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The project's raw CSV matches the Kaggle download byte for byte.
+- **Dataset B.** Nuno Antonio, Ana de Almeida and Luis Nunes, [Hotel booking demand datasets](https://doi.org/10.1016/j.dib.2018.11.126), *Data in Brief* 22 (2019), 41–49. The project's raw CSV matches Jesse Mostipak's [combined Kaggle edition](https://www.kaggle.com/datasets/jessemostipak/hotel-booking-demand) byte for byte. The publication and Kaggle edition identify [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+
+CC BY 4.0 permits sharing and adaptation with attribution, a license link, and an indication of changes. Team 04 preserved the raw CSVs and documents its derived features and transformations in the notebook and codebook.
 
 ## 5. Setup
 

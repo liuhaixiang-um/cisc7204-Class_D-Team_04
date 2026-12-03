@@ -26,8 +26,8 @@
   },
   {
     "path": "data/source_manifest.json",
-    "bytes": 1026,
-    "sha256": "93b4e24c828a0b8930d1444923dc0358c81826a88b25382733d87edde9cbafab"
+    "bytes": 1725,
+    "sha256": "2bffea794c1edf2fd2a6292e0e0f353d75ddc1a60d0071326938a1b95cc080be"
   },
   {
     "path": "environment_versions.json",
@@ -541,33 +541,18 @@
   },
   {
     "path": "README.md",
-    "bytes": 7952,
-    "sha256": "2caf29522e6f6932d1ce7c244f03314fb806214d8ef97f3c0e3da54ee6c0fa2f"
+    "bytes": 9164,
+    "sha256": "a89cf317c1325f10155cd1466e0c06fa0ff5bf894d20be5a40bf4e1077ae28d6"
   },
   {
     "path": "references/original_inputs_manifest.json",
-    "bytes": 1272,
-    "sha256": "6337089bcf735d70307e0d497f7dc1900c18e78f3293c5870d492741ceb866f5"
-  },
-  {
-    "path": "references/presentation_original.pptx",
-    "bytes": 680852,
-    "sha256": "b2c7b3e4d733e5a0d6cb6b4493c5934b3dae2df4062eac42d3e41364b045ba89"
-  },
-  {
-    "path": "references/project_proposal_original.pdf",
-    "bytes": 768635,
-    "sha256": "62ce3f603c763fd1cd59912e2cff10961701792e7f5bec92a4d788239ef8b578"
+    "bytes": 1658,
+    "sha256": "f1c0fa1940d7d8b079bc564e38d553aac463c1c3c627dd0bed390fe911d0480a"
   },
   {
     "path": "references/script_original.pdf",
     "bytes": 250324,
     "sha256": "1a7f9877c99dc17d85bd2d82618f25ca47f6d62eb85e12546c77520613df3a62"
-  },
-  {
-    "path": "references/workplan_original.docx",
-    "bytes": 41388,
-    "sha256": "d2033e377a68bf25453d7a2ac558d1822a613971fb3700361a976022adf3b301"
   },
   {
     "path": "requirements.lock.txt",
