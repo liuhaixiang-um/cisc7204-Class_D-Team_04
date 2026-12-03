@@ -71,13 +71,13 @@
   },
   {
     "path": "notebooks/01_project_rerun.html",
-    "bytes": 878575,
-    "sha256": "bf12b2cb23eeca674e2279d65e4d5b8e9457154c034a6473d56996307b78562c"
+    "bytes": 878572,
+    "sha256": "ca13b7570bd2bbfc662a227143457e7ef75e06f7763a28738992fe89f6a42279"
   },
   {
     "path": "notebooks/01_project_rerun.ipynb",
-    "bytes": 607754,
-    "sha256": "dc8b06a1a93a1eba5ead8dca81ac783ed3dcf3c222a14652dda0ce891b8e64fc"
+    "bytes": 607751,
+    "sha256": "ee863ab77f754a8db1d57e4577190ed2292ee8246fc9e3c96b3583f8bf53748f"
   },
   {
     "path": "outputs/01_source_calculations.xlsx",
@@ -541,8 +541,8 @@
   },
   {
     "path": "README.md",
-    "bytes": 8024,
-    "sha256": "e87deb27152eba021e26bcb28d40ca7d43a5631ffef10d854a428210033efd56"
+    "bytes": 7952,
+    "sha256": "2caf29522e6f6932d1ce7c244f03314fb806214d8ef97f3c0e3da54ee6c0fa2f"
   },
   {
     "path": "references/original_inputs_manifest.json",

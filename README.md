@@ -31,7 +31,7 @@ Everything unpacks into this single `hotel_cancellation/` folder.
 
 Project repository (public): **https://github.com/liuhaixiang-um/cisc7204-Class_D-Team_04**
 
-The repository mirrors this archive: README, data manifest, notebooks, source code, requirements and result tables. Replace the placeholder above with the published URL before submission.
+The repository mirrors this archive: README, data manifest, notebooks, source code, requirements and result tables.
 
 ## 4. Data
 
